@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Recipe Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="recipe-container">
+        <div class="recipe-header">
+            <h1 class="recipe-title">🍰 Chocolate Cake</h1>
+            <p class="recipe-subtitle">Decadent & Delicious Homemade Cake</p>
+        </div>
+
+        <div class="recipe-image">
+            🍰 Rich Chocolate Cake Image 🍰
+        </div>
+
+        <div class="recipe-content">
+            <div class="info-section">
+                <div class="info-item">
+                    <div class="info-value">45</div>
+                    <div class="info-label">Prep Time (min)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-value">30</div>
+                    <div class="info-label">Cook Time (min)</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-value">8</div>
+                    <div class="info-label">Servings</div>
+                </div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="timer" id="timer">
+                ⏰ Timer: <span id="timerDisplay">45:00</span>
+            </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <h2 class="section-title">🥄 Ingredients</h2>
+                    <button class="toggle-btn" onclick="toggleSection('ingredients')">Show Ingredients</button>
+                </div>
+                <div class="section-content" id="ingredients">
+                    <ul class="ingredients-list">
+                        <li class="ingredient-item">2 cups all-purpose flour</li>
+                        <li class="ingredient-item">2 cups granulated sugar</li>
+                        <li class="ingredient-item">¾ cup unsweetened cocoa powder</li>
+                        <li class="ingredient-item">2 teaspoons baking soda</li>
+                        <li class="ingredient-item">1 teaspoon baking powder</li>
+                        <li class="ingredient-item">1 teaspoon salt</li>
+                        <li class="ingredient-item">2 large eggs</li>
+                        <li class="ingredient-item">1 cup buttermilk</li>
+                        <li class="ingredient-item">1 cup strong black coffee (cooled)</li>
+                        <li class="ingredient-item">½ cup vegetable oil</li>
+                        <li class="ingredient-item">1 teaspoon vanilla extract</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <h2 class="section-title">👨‍🍳 Instructions</h2>
+                    <button class="toggle-btn" onclick="toggleSection('steps')">Show Steps</button>
+                </div>
+                <div class="section-content" id="steps">
+                    <ol class="steps-list">
+                        <li class="step-item">Preheat your oven to 350°F (175°C). Grease two 9-inch round cake pans and dust with cocoa powder.</li>
+                        <li class="step-item">In a large bowl, whisk together flour, sugar, cocoa powder, baking soda, baking powder, and salt.</li>
+                        <li class="step-item">In another bowl, beat eggs, then add buttermilk, coffee, oil, and vanilla extract. Mix well.</li>
+                        <li class="step-item">Pour the wet ingredients into the dry ingredients and stir until just combined. Don't overmix.</li>
+                        <li class="step-item">Divide batter evenly between prepared pans. Bake for 28-32 minutes until a toothpick comes out clean.</li>
+                        <li class="step-item">Cool in pans for 10 minutes, then turn out onto wire racks to cool completely before frosting.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="start-cooking-btn" onclick="startCooking()">🚀 Start Cooking!</button>
+                <button class="control-btn" id="nextBtn" onclick="nextStep()">Next Step</button>
+                <button class="control-btn" id="prevBtn" onclick="prevStep()">Previous Step</button>
+                <button class="control-btn" id="resetBtn" onclick="resetCooking()">Reset</button>
+                <button class="control-btn" onclick="window.print()">🖨️ Print Recipe</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
